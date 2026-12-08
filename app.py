@@ -60,11 +60,28 @@ def reset_agent():
     st.session_state.playing = False
 
 
+# Initialize the agent
 if "agent" not in st.session_state:
+    reset_agent()
+
+# Check if any settings have changed
+agent = st.session_state.agent
+
+if (
+    agent.seed != int(seed)
+    or agent.difficulty != difficulty
+    or agent.method != method
+    or agent.strategy != strategy
+):
     reset_agent()
 
 if "playing" not in st.session_state:
     st.session_state.playing = False
+# Apply new simulation settings
+if st.sidebar.button("Apply Settings"):
+    st.session_state.playing = False
+    reset_agent()
+    st.sidebar.success("Settings applied!")
 
 # Simulation controls
 c1, c2, c3, c4 = st.columns(4)
@@ -129,9 +146,7 @@ colors = {
     "E": "#2563eb"
 }
 
-guardians = agent.dungeon.guardian_positions(
-    agent.turn
-)
+guardians = agent.active_guardians()
 
 columns = st.columns(2)
 
@@ -180,10 +195,7 @@ for floor in range(2):
                 if position in agent.path:
                     color = "#38bdf8"
 
-                if (
-                    position in guardians
-                    and position not in agent.defeated_guardians
-                ):
+                if position in guardians:
                     color = "#ef4444"
                     symbol = "👹"
 

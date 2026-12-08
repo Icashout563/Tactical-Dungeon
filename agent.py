@@ -88,14 +88,19 @@ class DungeonAgent:
                 return relic
 
         return self.dungeon.exit
+    def active_guardians(self):
+        guardians = self.dungeon.guardian_positions(self.turn)
 
+        return [g for g in guardians
+                if g[0] not in self.defeated_guardians]
+    
+
+    
     def plan_route(self):
 
         goal = self.get_goal()
 
-        guardians = self.dungeon.guardian_positions(
-            self.turn
-        )
+        guardians = self.active_guardians()
 
         result = search.solve(
             self.dungeon,
@@ -112,9 +117,7 @@ class DungeonAgent:
 
     def assess_threat(self):
 
-        guardians = self.dungeon.guardian_positions(
-            self.turn
-        )
+        guardians = self.active_guardians()
 
         f, r, c = self.position
 
@@ -220,31 +223,17 @@ class DungeonAgent:
 
 
     def check_guardian(self):
-
-        guardians = self.dungeon.guardian_positions(
-            self.turn
-        )
-
         f, r, c = self.position
 
-        for guardian in guardians:
-
-            gf, gr, gc = guardian
-
-            if guardian in self.defeated_guardians:
-                continue
-
+        for gf, gr, gc in self.active_guardians():
             distance = abs(gr - r) + abs(gc - c)
 
             if gf == f and distance <= 1:
 
                 if self.fight_guardian():
-                    self.defeated_guardians.add(
-                        guardian
-                    )
+                    self.defeated_guardians.add(gf)
 
                 return
-
 
     def strategic_decision(self):
 
@@ -302,6 +291,20 @@ class DungeonAgent:
 
         return True
 
+    def handle_trap(self):
+        self.record("Trap encountered.")
+
+        # A trap has a chance of causing damage.
+        if self.rng.random() < self.mdp_model.danger:
+            self.health = max(0, self.health - 2)
+            self.record(f"Trap caused 2 damage. Health: {self.health}")
+        else:
+                self.record("Party avoided trap damage.")
+
+        if self.health == 0:
+            self.finished = True
+            self.success = False
+            self.record("MISSION FAILED: Party defeated by a trap.")
 
     def step(self):
 
@@ -341,7 +344,9 @@ class DungeonAgent:
             )
 
             if tile == "T":
-                self.record("Trap encountered.")
+                self.handle_trap()
+                if self.finished:
+                    return
 
             elif tile == "M":
                 self.record("Mud slowed the party.")
