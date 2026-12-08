@@ -1,0 +1,10 @@
+gamma,danger,start_action,retreat_states,changed
+0.5,0.15,advance,18,40
+0.5,0.35,advance,24,29
+0.5,0.65,advance,32,37
+0.9,0.15,advance,3,23
+0.9,0.35,advance,14,0
+0.9,0.65,scan,22,22
+0.99,0.15,advance,1,49
+0.99,0.35,scan,12,42
+0.99,0.65,scan,19,49

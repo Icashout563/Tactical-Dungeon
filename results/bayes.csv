@@ -1,0 +1,4 @@
+query,evidence,variable_elimination,enumeration
+BossAmbush,{'Footsteps': True},0.7136869589116394,0.7136869589116394
+CursedChest,{'RuneGlow': True},0.698068451372416,0.6980684513724161
+RoomType,"{'TorchFlicker': True, 'Footsteps': False}",0.471444731193078,0.47144473119307784

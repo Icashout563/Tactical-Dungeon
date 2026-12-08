@@ -1,0 +1,4169 @@
+{
+  "gamma": 0.9,
+  "states": [
+    "(1, 0, 0, 0, 0, 0, 0)",
+    "(1, 0, 0, 0, 0, 0, 1)",
+    "(1, 0, 0, 0, 0, 1, 0)",
+    "(1, 0, 0, 0, 0, 1, 1)",
+    "(1, 0, 0, 0, 1, 0, 0)",
+    "(1, 0, 0, 0, 1, 0, 1)",
+    "(1, 0, 0, 0, 1, 1, 0)",
+    "(1, 0, 0, 0, 1, 1, 1)",
+    "(1, 0, 0, 1, 0, 0, 0)",
+    "(1, 0, 0, 1, 0, 0, 1)",
+    "(1, 0, 0, 1, 0, 1, 0)",
+    "(1, 0, 0, 1, 0, 1, 1)",
+    "(1, 0, 0, 1, 1, 0, 0)",
+    "(1, 0, 0, 1, 1, 0, 1)",
+    "(1, 0, 0, 1, 1, 1, 0)",
+    "(1, 0, 0, 1, 1, 1, 1)",
+    "(1, 0, 1, 0, 0, 0, 0)",
+    "(1, 0, 1, 0, 0, 0, 1)",
+    "(1, 0, 1, 0, 0, 1, 0)",
+    "(1, 0, 1, 0, 0, 1, 1)",
+    "(1, 0, 1, 0, 1, 0, 0)",
+    "(1, 0, 1, 0, 1, 0, 1)",
+    "(1, 0, 1, 0, 1, 1, 0)",
+    "(1, 0, 1, 0, 1, 1, 1)",
+    "(1, 0, 1, 1, 0, 0, 0)",
+    "(1, 0, 1, 1, 0, 0, 1)",
+    "(1, 0, 1, 1, 0, 1, 0)",
+    "(1, 0, 1, 1, 0, 1, 1)",
+    "(1, 0, 1, 1, 1, 0, 0)",
+    "(1, 0, 1, 1, 1, 0, 1)",
+    "(1, 0, 1, 1, 1, 1, 0)",
+    "(1, 0, 1, 1, 1, 1, 1)",
+    "(1, 1, 0, 0, 0, 0, 0)",
+    "(1, 1, 0, 0, 0, 0, 1)",
+    "(1, 1, 0, 0, 0, 1, 0)",
+    "(1, 1, 0, 0, 0, 1, 1)",
+    "(1, 1, 0, 0, 1, 0, 0)",
+    "(1, 1, 0, 0, 1, 0, 1)",
+    "(1, 1, 0, 0, 1, 1, 0)",
+    "(1, 1, 0, 0, 1, 1, 1)",
+    "(1, 1, 0, 1, 0, 0, 0)",
+    "(1, 1, 0, 1, 0, 0, 1)",
+    "(1, 1, 0, 1, 0, 1, 0)",
+    "(1, 1, 0, 1, 0, 1, 1)",
+    "(1, 1, 0, 1, 1, 0, 0)",
+    "(1, 1, 0, 1, 1, 0, 1)",
+    "(1, 1, 0, 1, 1, 1, 0)",
+    "(1, 1, 0, 1, 1, 1, 1)",
+    "(1, 1, 1, 0, 0, 0, 0)",
+    "(1, 1, 1, 0, 0, 0, 1)",
+    "(1, 1, 1, 0, 0, 1, 0)",
+    "(1, 1, 1, 0, 0, 1, 1)",
+    "(1, 1, 1, 0, 1, 0, 0)",
+    "(1, 1, 1, 0, 1, 0, 1)",
+    "(1, 1, 1, 0, 1, 1, 0)",
+    "(1, 1, 1, 0, 1, 1, 1)",
+    "(1, 1, 1, 1, 0, 0, 0)",
+    "(1, 1, 1, 1, 0, 0, 1)",
+    "(1, 1, 1, 1, 0, 1, 0)",
+    "(1, 1, 1, 1, 0, 1, 1)",
+    "(1, 1, 1, 1, 1, 0, 0)",
+    "(1, 1, 1, 1, 1, 0, 1)",
+    "(1, 1, 1, 1, 1, 1, 0)",
+    "(1, 1, 1, 1, 1, 1, 1)",
+    "(2, 0, 0, 0, 0, 0, 0)",
+    "(2, 0, 0, 0, 0, 0, 1)",
+    "(2, 0, 0, 0, 0, 1, 0)",
+    "(2, 0, 0, 0, 0, 1, 1)",
+    "(2, 0, 0, 0, 1, 0, 0)",
+    "(2, 0, 0, 0, 1, 0, 1)",
+    "(2, 0, 0, 0, 1, 1, 0)",
+    "(2, 0, 0, 0, 1, 1, 1)",
+    "(2, 0, 0, 1, 0, 0, 0)",
+    "(2, 0, 0, 1, 0, 0, 1)",
+    "(2, 0, 0, 1, 0, 1, 0)",
+    "(2, 0, 0, 1, 0, 1, 1)",
+    "(2, 0, 0, 1, 1, 0, 0)",
+    "(2, 0, 0, 1, 1, 0, 1)",
+    "(2, 0, 0, 1, 1, 1, 0)",
+    "(2, 0, 0, 1, 1, 1, 1)",
+    "(2, 0, 1, 0, 0, 0, 0)",
+    "(2, 0, 1, 0, 0, 0, 1)",
+    "(2, 0, 1, 0, 0, 1, 0)",
+    "(2, 0, 1, 0, 0, 1, 1)",
+    "(2, 0, 1, 0, 1, 0, 0)",
+    "(2, 0, 1, 0, 1, 0, 1)",
+    "(2, 0, 1, 0, 1, 1, 0)",
+    "(2, 0, 1, 0, 1, 1, 1)",
+    "(2, 0, 1, 1, 0, 0, 0)",
+    "(2, 0, 1, 1, 0, 0, 1)",
+    "(2, 0, 1, 1, 0, 1, 0)",
+    "(2, 0, 1, 1, 0, 1, 1)",
+    "(2, 0, 1, 1, 1, 0, 0)",
+    "(2, 0, 1, 1, 1, 0, 1)",
+    "(2, 0, 1, 1, 1, 1, 0)",
+    "(2, 0, 1, 1, 1, 1, 1)",
+    "(2, 1, 0, 0, 0, 0, 0)",
+    "(2, 1, 0, 0, 0, 0, 1)",
+    "(2, 1, 0, 0, 0, 1, 0)",
+    "(2, 1, 0, 0, 0, 1, 1)",
+    "(2, 1, 0, 0, 1, 0, 0)",
+    "(2, 1, 0, 0, 1, 0, 1)",
+    "(2, 1, 0, 0, 1, 1, 0)",
+    "(2, 1, 0, 0, 1, 1, 1)",
+    "(2, 1, 0, 1, 0, 0, 0)",
+    "(2, 1, 0, 1, 0, 0, 1)",
+    "(2, 1, 0, 1, 0, 1, 0)",
+    "(2, 1, 0, 1, 0, 1, 1)",
+    "(2, 1, 0, 1, 1, 0, 0)",
+    "(2, 1, 0, 1, 1, 0, 1)",
+    "(2, 1, 0, 1, 1, 1, 0)",
+    "(2, 1, 0, 1, 1, 1, 1)",
+    "(2, 1, 1, 0, 0, 0, 0)",
+    "(2, 1, 1, 0, 0, 0, 1)",
+    "(2, 1, 1, 0, 0, 1, 0)",
+    "(2, 1, 1, 0, 0, 1, 1)",
+    "(2, 1, 1, 0, 1, 0, 0)",
+    "(2, 1, 1, 0, 1, 0, 1)",
+    "(2, 1, 1, 0, 1, 1, 0)",
+    "(2, 1, 1, 0, 1, 1, 1)",
+    "(2, 1, 1, 1, 0, 0, 0)",
+    "(2, 1, 1, 1, 0, 0, 1)",
+    "(2, 1, 1, 1, 0, 1, 0)",
+    "(2, 1, 1, 1, 0, 1, 1)",
+    "(2, 1, 1, 1, 1, 0, 0)",
+    "(2, 1, 1, 1, 1, 0, 1)",
+    "(2, 1, 1, 1, 1, 1, 0)",
+    "(2, 1, 1, 1, 1, 1, 1)",
+    "('end',)"
+  ],
+  "terminal": "('end',)",
+  "transitions": [
+    {
+      "state": "(1, 0, 0, 0, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 0)",
+      "probability": 0.6775,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 0, 0, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 0, 0, 0, 0, 0)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 0, 0, 0, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 0, 0, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 1)",
+      "probability": 0.6775,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 0, 0, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 0, 0, 0, 0, 1)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 0, 0, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 0, 0, 0, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 0, 0, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 0)",
+      "probability": 0.44999999999999996,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 0, 0, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 0, 0, 0, 1, 0)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 0, 0, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 0, 0, 0, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 0, 0, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 1)",
+      "probability": 0.44999999999999996,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 0, 0, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 0, 0, 0, 1, 1)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 0, 0, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 0, 0, 0, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 0, 0, 0, 1, 1)",
+      "action": "scan",
+      "next_state": "(1, 0, 0, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 0, 0, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 0)",
+      "probability": 0.6775,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 0, 0, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 0, 0, 1, 0, 0)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 0, 0, 1, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 0, 0, 0, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 1)",
+      "probability": 0.6775,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 0, 0, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 0, 0, 1, 0, 1)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 0, 1, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 0, 0, 1, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 0, 0, 0, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 0)",
+      "probability": 0.44999999999999996,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 0, 0, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 0, 0, 1, 1, 0)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 0, 1, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 0, 0, 1, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 0, 0, 0, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 1)",
+      "probability": 0.44999999999999996,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 0, 0, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 0, 0, 1, 1, 1)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 0, 1, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 0, 0, 1, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 0, 0, 0, 1, 1, 1)",
+      "action": "scan",
+      "next_state": "(1, 0, 0, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 0)",
+      "probability": 0.6775,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 0, 0)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 1, 0, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 0, 0)",
+      "action": "drink_potion",
+      "next_state": "(1, 1, 0, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 1)",
+      "probability": 0.6775,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 0, 1)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 1, 0, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 0, 1)",
+      "action": "drink_potion",
+      "next_state": "(1, 1, 0, 0, 0, 0, 1)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 0)",
+      "probability": 0.44999999999999996,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 1, 0)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 1, 0, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 1, 0)",
+      "action": "drink_potion",
+      "next_state": "(1, 1, 0, 0, 0, 1, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 1)",
+      "probability": 0.44999999999999996,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 1, 1)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 1, 0, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 1, 1)",
+      "action": "drink_potion",
+      "next_state": "(1, 1, 0, 0, 0, 1, 1)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 0, 1, 0, 1, 1)",
+      "action": "scan",
+      "next_state": "(1, 0, 0, 1, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 0)",
+      "probability": 0.6775,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 0, 0)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 1, 1, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 0, 0)",
+      "action": "drink_potion",
+      "next_state": "(1, 1, 0, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 1)",
+      "probability": 0.6775,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 0, 1)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 1, 1, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 0, 1)",
+      "action": "drink_potion",
+      "next_state": "(1, 1, 0, 0, 1, 0, 1)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 0)",
+      "probability": 0.44999999999999996,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 1, 0)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 1, 1, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 1, 0)",
+      "action": "drink_potion",
+      "next_state": "(1, 1, 0, 0, 1, 1, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 1)",
+      "probability": 0.44999999999999996,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 1, 1)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 1, 1, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 1, 1)",
+      "action": "drink_potion",
+      "next_state": "(1, 1, 0, 0, 1, 1, 1)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 0, 1, 1, 1, 1)",
+      "action": "scan",
+      "next_state": "(1, 0, 0, 1, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 0, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 0)",
+      "probability": 0.8275,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 1, 0, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 1, 0, 0, 0, 0)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 1, 0, 0, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 0, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 1)",
+      "probability": 0.8275,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 1, 0, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 1, 0, 0, 0, 1)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 0, 0, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 1, 0, 0, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 0, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 0)",
+      "probability": 0.6000000000000001,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 1, 0, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 1, 0, 0, 1, 0)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 0, 0, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 1, 0, 0, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 0, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 1)",
+      "probability": 0.6000000000000001,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 1, 0, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 1, 0, 0, 1, 1)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 0, 0, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 1, 0, 0, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 0, 0, 1, 1)",
+      "action": "scan",
+      "next_state": "(1, 0, 1, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 0, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 0)",
+      "probability": 0.8275,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 1, 0, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 1, 0, 1, 0, 0)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 1, 0, 1, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 0, 1, 0, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 1)",
+      "probability": 0.8275,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 1, 0, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 1, 0, 1, 0, 1)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 0, 1, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 1, 0, 1, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 0, 1, 0, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 0)",
+      "probability": 0.6000000000000001,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 1, 0, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 1, 0, 1, 1, 0)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 0, 1, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 1, 0, 1, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 0, 1, 0, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 1)",
+      "probability": 0.6000000000000001,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 1, 0, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 1, 0, 1, 1, 1)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 0, 1, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 1, 0, 1, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 0, 1, 0, 1, 1, 1)",
+      "action": "scan",
+      "next_state": "(1, 0, 1, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 0)",
+      "probability": 0.8275,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 0, 0)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 1, 0, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 0, 0)",
+      "action": "drink_potion",
+      "next_state": "(1, 1, 1, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 1)",
+      "probability": 0.8275,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 0, 1)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 1, 0, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 0, 1)",
+      "action": "drink_potion",
+      "next_state": "(1, 1, 1, 0, 0, 0, 1)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 0)",
+      "probability": 0.6000000000000001,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 1, 0)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 1, 0, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 1, 0)",
+      "action": "drink_potion",
+      "next_state": "(1, 1, 1, 0, 0, 1, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 1)",
+      "probability": 0.6000000000000001,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 1, 1)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 1, 0, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 1, 1)",
+      "action": "drink_potion",
+      "next_state": "(1, 1, 1, 0, 0, 1, 1)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 1, 0, 1, 1)",
+      "action": "scan",
+      "next_state": "(1, 0, 1, 1, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 0)",
+      "probability": 0.8275,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 0, 0)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 1, 1, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 0, 0)",
+      "action": "drink_potion",
+      "next_state": "(1, 1, 1, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 1)",
+      "probability": 0.8275,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 0, 1)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 1, 1, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 0, 1)",
+      "action": "drink_potion",
+      "next_state": "(1, 1, 1, 0, 1, 0, 1)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 0)",
+      "probability": 0.6000000000000001,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 1, 0)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 1, 1, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 1, 0)",
+      "action": "drink_potion",
+      "next_state": "(1, 1, 1, 0, 1, 1, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 1)",
+      "probability": 0.6000000000000001,
+      "reward": 5
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": -30
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 1, 1)",
+      "action": "rest",
+      "next_state": "(1, 0, 1, 1, 1, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 1, 1)",
+      "action": "drink_potion",
+      "next_state": "(1, 1, 1, 0, 1, 1, 1)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 0, 1, 1, 1, 1, 1)",
+      "action": "scan",
+      "next_state": "(1, 0, 1, 1, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 0, 0, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 0, 1, 1, 0)",
+      "probability": 0.6775,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 0, 0, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 0)",
+      "probability": 0.32249999999999995,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 0, 0, 0, 0, 0)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 0, 0, 0, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 0, 0, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 0, 1, 1, 1)",
+      "probability": 0.6775,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 0, 0, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 1)",
+      "probability": 0.32249999999999995,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 0, 0, 0, 0, 1)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 0, 0, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 0, 0, 0, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 0, 0, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 0, 1, 1, 0)",
+      "probability": 0.44999999999999996,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 0, 0, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 0)",
+      "probability": 0.55,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 0, 0, 0, 1, 0)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 0, 0, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 0, 0, 0, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 0, 0, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 0, 1, 1, 1)",
+      "probability": 0.44999999999999996,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 0, 0, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 1)",
+      "probability": 0.55,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 0, 0, 0, 1, 1)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 0, 0, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 0, 0, 0, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 0, 0, 0, 1, 1)",
+      "action": "scan",
+      "next_state": "(1, 1, 0, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 0, 0, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 0, 1, 1, 0)",
+      "probability": 0.6775,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 0, 0, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 0)",
+      "probability": 0.32249999999999995,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 0, 0, 1, 0, 0)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 0, 0, 1, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 1, 0, 0, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 0, 1, 1, 1)",
+      "probability": 0.6775,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 0, 0, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 1)",
+      "probability": 0.32249999999999995,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 0, 0, 1, 0, 1)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 0, 1, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 0, 0, 1, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 1, 0, 0, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 0, 1, 1, 0)",
+      "probability": 0.44999999999999996,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 0, 0, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 0)",
+      "probability": 0.55,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 0, 0, 1, 1, 0)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 0, 1, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 0, 0, 1, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 1, 0, 0, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 0, 1, 1, 1)",
+      "probability": 0.44999999999999996,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 0, 0, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 1)",
+      "probability": 0.55,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 0, 0, 1, 1, 1)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 0, 1, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 0, 0, 1, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 1, 0, 0, 1, 1, 1)",
+      "action": "scan",
+      "next_state": "(1, 1, 0, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 0, 1, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 1, 1, 1, 0)",
+      "probability": 0.6775,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 0, 1, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 0)",
+      "probability": 0.32249999999999995,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 0, 1, 0, 0, 0)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 1, 0, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 0, 1, 0, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 0, 1, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 1, 1, 1, 1)",
+      "probability": 0.6775,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 0, 1, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 1)",
+      "probability": 0.32249999999999995,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 0, 1, 0, 0, 1)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 1, 0, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 0, 1, 0, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 0, 1, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 1, 1, 1, 0)",
+      "probability": 0.44999999999999996,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 0, 1, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 0)",
+      "probability": 0.55,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 0, 1, 0, 1, 0)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 1, 0, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 0, 1, 0, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 0, 1, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 1, 1, 1, 1)",
+      "probability": 0.44999999999999996,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 0, 1, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 1)",
+      "probability": 0.55,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 0, 1, 0, 1, 1)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 1, 0, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 0, 1, 0, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 0, 1, 0, 1, 1)",
+      "action": "scan",
+      "next_state": "(1, 1, 0, 1, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 0, 1, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 1, 1, 1, 0)",
+      "probability": 0.6775,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 0, 1, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 0)",
+      "probability": 0.32249999999999995,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 0, 1, 1, 0, 0)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 1, 1, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 0, 1, 1, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 1, 0, 1, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 1, 1, 1, 1)",
+      "probability": 0.6775,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 0, 1, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 1)",
+      "probability": 0.32249999999999995,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 0, 1, 1, 0, 1)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 1, 1, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 0, 1, 1, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 1, 0, 1, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 1, 1, 1, 0)",
+      "probability": 0.44999999999999996,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 0, 1, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 0)",
+      "probability": 0.55,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 0, 1, 1, 1, 0)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 1, 1, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 0, 1, 1, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 1, 0, 1, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 1, 1, 1, 1)",
+      "probability": 0.44999999999999996,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 0, 1, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 1)",
+      "probability": 0.55,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 0, 1, 1, 1, 1)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 1, 1, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 0, 1, 1, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 1, 0, 1, 1, 1, 1)",
+      "action": "scan",
+      "next_state": "(1, 1, 0, 1, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 1, 0, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 0, 1, 1, 0)",
+      "probability": 0.8275,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 1, 0, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 0)",
+      "probability": 0.1725,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 1, 0, 0, 0, 0)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 1, 0, 0, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 1, 0, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 0, 1, 1, 1)",
+      "probability": 0.8275,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 1, 0, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 1)",
+      "probability": 0.1725,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 1, 0, 0, 0, 1)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 0, 0, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 1, 0, 0, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 1, 0, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 0, 1, 1, 0)",
+      "probability": 0.6000000000000001,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 1, 0, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 0)",
+      "probability": 0.39999999999999997,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 1, 0, 0, 1, 0)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 0, 0, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 1, 0, 0, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 1, 0, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 0, 1, 1, 1)",
+      "probability": 0.6000000000000001,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 1, 0, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 1)",
+      "probability": 0.39999999999999997,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 1, 0, 0, 1, 1)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 0, 0, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 1, 0, 0, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 1, 0, 0, 1, 1)",
+      "action": "scan",
+      "next_state": "(1, 1, 1, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 1, 0, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 0, 1, 1, 0)",
+      "probability": 0.8275,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 1, 0, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 0)",
+      "probability": 0.1725,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 1, 0, 1, 0, 0)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 1, 0, 1, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 1, 1, 0, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 0, 1, 1, 1)",
+      "probability": 0.8275,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 1, 0, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 1)",
+      "probability": 0.1725,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 1, 0, 1, 0, 1)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 0, 1, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 1, 0, 1, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 1, 1, 0, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 0, 1, 1, 0)",
+      "probability": 0.6000000000000001,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 1, 0, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 0)",
+      "probability": 0.39999999999999997,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 1, 0, 1, 1, 0)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 0, 1, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 1, 0, 1, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 1, 1, 0, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 0, 1, 1, 1)",
+      "probability": 0.6000000000000001,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 1, 0, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 0, 1, 1, 1)",
+      "probability": 0.39999999999999997,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 1, 0, 1, 1, 1)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 0, 1, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 1, 0, 1, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 1, 1, 0, 1, 1, 1)",
+      "action": "scan",
+      "next_state": "(1, 1, 1, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 1, 1, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 1, 1, 1, 0)",
+      "probability": 0.8275,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 1, 1, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 0)",
+      "probability": 0.1725,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 1, 1, 0, 0, 0)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 1, 0, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 1, 1, 0, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 1, 1, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 1, 1, 1, 1)",
+      "probability": 0.8275,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 1, 1, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 1)",
+      "probability": 0.1725,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 1, 1, 0, 0, 1)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 1, 0, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 1, 1, 0, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 1, 1, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 1, 1, 1, 0)",
+      "probability": 0.6000000000000001,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 1, 1, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 0)",
+      "probability": 0.39999999999999997,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 1, 1, 0, 1, 0)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 1, 0, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 1, 1, 0, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 1, 1, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 1, 1, 1, 1)",
+      "probability": 0.6000000000000001,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 1, 1, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 1)",
+      "probability": 0.39999999999999997,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 1, 1, 0, 1, 1)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 1, 0, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 1, 1, 0, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 1, 1, 0, 1, 1)",
+      "action": "scan",
+      "next_state": "(1, 1, 1, 1, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(1, 1, 1, 1, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 1, 1, 1, 0)",
+      "probability": 0.8275,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 1, 1, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 0)",
+      "probability": 0.1725,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 1, 1, 1, 0, 0)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 1, 1, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 1, 1, 1, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 1, 1, 1, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 1, 1, 1, 1)",
+      "probability": 0.8275,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 1, 1, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 1)",
+      "probability": 0.1725,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 1, 1, 1, 0, 1)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 1, 1, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 1, 1, 1, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 1, 1, 1, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 1, 1, 1, 0)",
+      "probability": 0.6000000000000001,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 1, 1, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 0)",
+      "probability": 0.39999999999999997,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 1, 1, 1, 1, 0)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 1, 1, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 1, 1, 1, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 1, 1, 1, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 1, 0, 1, 1, 1, 1)",
+      "probability": 0.6000000000000001,
+      "reward": 5
+    },
+    {
+      "state": "(1, 1, 1, 1, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "(2, 0, 0, 1, 1, 1, 1)",
+      "probability": 0.39999999999999997,
+      "reward": -4
+    },
+    {
+      "state": "(1, 1, 1, 1, 1, 1, 1)",
+      "action": "rest",
+      "next_state": "(1, 1, 1, 1, 1, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(1, 1, 1, 1, 1, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(1, 1, 1, 1, 1, 1, 1)",
+      "action": "scan",
+      "next_state": "(1, 1, 1, 1, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 0, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6775,
+      "reward": 15
+    },
+    {
+      "state": "(2, 0, 0, 0, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 0, 0, 0, 0, 0)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 0, 0, 0, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 0, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6775,
+      "reward": 15
+    },
+    {
+      "state": "(2, 0, 0, 0, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 0, 0, 0, 0, 1)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 0, 0, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 0, 0, 0, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 0, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.44999999999999996,
+      "reward": 15
+    },
+    {
+      "state": "(2, 0, 0, 0, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 0, 0, 0, 1, 0)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 0, 0, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 0, 0, 0, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 0, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.44999999999999996,
+      "reward": 15
+    },
+    {
+      "state": "(2, 0, 0, 0, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 0, 0, 0, 1, 1)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 0, 0, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 0, 0, 0, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 0, 0, 1, 1)",
+      "action": "scan",
+      "next_state": "(2, 0, 0, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 0, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6775,
+      "reward": 23
+    },
+    {
+      "state": "(2, 0, 0, 0, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 0, 0, 1, 0, 0)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 0, 0, 1, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 0, 0, 0, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6775,
+      "reward": 23
+    },
+    {
+      "state": "(2, 0, 0, 0, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 0, 0, 1, 0, 1)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 0, 1, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 0, 0, 1, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 0, 0, 0, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.44999999999999996,
+      "reward": 23
+    },
+    {
+      "state": "(2, 0, 0, 0, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 0, 0, 1, 1, 0)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 0, 1, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 0, 0, 1, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 0, 0, 0, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.44999999999999996,
+      "reward": 23
+    },
+    {
+      "state": "(2, 0, 0, 0, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 0, 0, 1, 1, 1)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 0, 1, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 0, 0, 1, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 0, 0, 0, 1, 1, 1)",
+      "action": "scan",
+      "next_state": "(2, 0, 0, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6775,
+      "reward": 15
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 0, 0)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 1, 0, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 0, 0)",
+      "action": "drink_potion",
+      "next_state": "(2, 1, 0, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6775,
+      "reward": 15
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 0, 1)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 1, 0, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 0, 1)",
+      "action": "drink_potion",
+      "next_state": "(2, 1, 0, 0, 0, 0, 1)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.44999999999999996,
+      "reward": 15
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 1, 0)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 1, 0, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 1, 0)",
+      "action": "drink_potion",
+      "next_state": "(2, 1, 0, 0, 0, 1, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.44999999999999996,
+      "reward": 15
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 1, 1)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 1, 0, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 1, 1)",
+      "action": "drink_potion",
+      "next_state": "(2, 1, 0, 0, 0, 1, 1)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 1, 0, 1, 1)",
+      "action": "scan",
+      "next_state": "(2, 0, 0, 1, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6775,
+      "reward": 23
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 0, 0)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 1, 1, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 0, 0)",
+      "action": "drink_potion",
+      "next_state": "(2, 1, 0, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6775,
+      "reward": 23
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 0, 1)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 1, 1, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 0, 1)",
+      "action": "drink_potion",
+      "next_state": "(2, 1, 0, 0, 1, 0, 1)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.44999999999999996,
+      "reward": 23
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 1, 0)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 1, 1, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 1, 0)",
+      "action": "drink_potion",
+      "next_state": "(2, 1, 0, 0, 1, 1, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.44999999999999996,
+      "reward": 23
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 1, 1)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 1, 1, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 1, 1)",
+      "action": "drink_potion",
+      "next_state": "(2, 1, 0, 0, 1, 1, 1)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 0, 1, 1, 1, 1)",
+      "action": "scan",
+      "next_state": "(2, 0, 0, 1, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 0, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.8275,
+      "reward": 15
+    },
+    {
+      "state": "(2, 0, 1, 0, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 1, 0, 0, 0, 0)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 1, 0, 0, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 0, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.8275,
+      "reward": 15
+    },
+    {
+      "state": "(2, 0, 1, 0, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 1, 0, 0, 0, 1)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 0, 0, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 1, 0, 0, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 0, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6000000000000001,
+      "reward": 15
+    },
+    {
+      "state": "(2, 0, 1, 0, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 1, 0, 0, 1, 0)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 0, 0, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 1, 0, 0, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 0, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6000000000000001,
+      "reward": 15
+    },
+    {
+      "state": "(2, 0, 1, 0, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 1, 0, 0, 1, 1)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 0, 0, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 1, 0, 0, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 0, 0, 1, 1)",
+      "action": "scan",
+      "next_state": "(2, 0, 1, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 0, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.8275,
+      "reward": 23
+    },
+    {
+      "state": "(2, 0, 1, 0, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 1, 0, 1, 0, 0)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 1, 0, 1, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 0, 1, 0, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.8275,
+      "reward": 23
+    },
+    {
+      "state": "(2, 0, 1, 0, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 1, 0, 1, 0, 1)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 0, 1, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 1, 0, 1, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 0, 1, 0, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6000000000000001,
+      "reward": 23
+    },
+    {
+      "state": "(2, 0, 1, 0, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 1, 0, 1, 1, 0)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 0, 1, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 1, 0, 1, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 0, 1, 0, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6000000000000001,
+      "reward": 23
+    },
+    {
+      "state": "(2, 0, 1, 0, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 1, 0, 1, 1, 1)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 0, 1, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 1, 0, 1, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 0, 1, 0, 1, 1, 1)",
+      "action": "scan",
+      "next_state": "(2, 0, 1, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.8275,
+      "reward": 15
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 0, 0)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 1, 0, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 0, 0)",
+      "action": "drink_potion",
+      "next_state": "(2, 1, 1, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.8275,
+      "reward": 15
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 0, 1)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 1, 0, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 0, 1)",
+      "action": "drink_potion",
+      "next_state": "(2, 1, 1, 0, 0, 0, 1)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6000000000000001,
+      "reward": 15
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 1, 0)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 1, 0, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 1, 0)",
+      "action": "drink_potion",
+      "next_state": "(2, 1, 1, 0, 0, 1, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6000000000000001,
+      "reward": 15
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 1, 1)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 1, 0, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 1, 1)",
+      "action": "drink_potion",
+      "next_state": "(2, 1, 1, 0, 0, 1, 1)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 1, 0, 1, 1)",
+      "action": "scan",
+      "next_state": "(2, 0, 1, 1, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.8275,
+      "reward": 23
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 0, 0)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 1, 1, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 0, 0)",
+      "action": "drink_potion",
+      "next_state": "(2, 1, 1, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.8275,
+      "reward": 23
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 0, 1)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 1, 1, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 0, 1)",
+      "action": "drink_potion",
+      "next_state": "(2, 1, 1, 0, 1, 0, 1)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6000000000000001,
+      "reward": 23
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 1, 0)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 1, 1, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 1, 0)",
+      "action": "drink_potion",
+      "next_state": "(2, 1, 1, 0, 1, 1, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6000000000000001,
+      "reward": 23
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": -30
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 1, 1)",
+      "action": "rest",
+      "next_state": "(2, 0, 1, 1, 1, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 1, 1)",
+      "action": "drink_potion",
+      "next_state": "(2, 1, 1, 0, 1, 1, 1)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 0, 1, 1, 1, 1, 1)",
+      "action": "scan",
+      "next_state": "(2, 0, 1, 1, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 0, 0, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6775,
+      "reward": 15
+    },
+    {
+      "state": "(2, 1, 0, 0, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 0, 0, 0, 0, 0)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 0, 0, 0, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 0, 0, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6775,
+      "reward": 15
+    },
+    {
+      "state": "(2, 1, 0, 0, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 0, 0, 0, 0, 1)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 0, 0, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 0, 0, 0, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 0, 0, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.44999999999999996,
+      "reward": 15
+    },
+    {
+      "state": "(2, 1, 0, 0, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 0, 0, 0, 1, 0)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 0, 0, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 0, 0, 0, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 0, 0, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.44999999999999996,
+      "reward": 15
+    },
+    {
+      "state": "(2, 1, 0, 0, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 0, 0, 0, 1, 1)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 0, 0, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 0, 0, 0, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 0, 0, 0, 1, 1)",
+      "action": "scan",
+      "next_state": "(2, 1, 0, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 0, 0, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6775,
+      "reward": 23
+    },
+    {
+      "state": "(2, 1, 0, 0, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": 14
+    },
+    {
+      "state": "(2, 1, 0, 0, 1, 0, 0)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 0, 0, 1, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 0, 0, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6775,
+      "reward": 23
+    },
+    {
+      "state": "(2, 1, 0, 0, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": 14
+    },
+    {
+      "state": "(2, 1, 0, 0, 1, 0, 1)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 0, 1, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 0, 0, 1, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 0, 0, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.44999999999999996,
+      "reward": 23
+    },
+    {
+      "state": "(2, 1, 0, 0, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": 14
+    },
+    {
+      "state": "(2, 1, 0, 0, 1, 1, 0)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 0, 1, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 0, 0, 1, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 0, 0, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.44999999999999996,
+      "reward": 23
+    },
+    {
+      "state": "(2, 1, 0, 0, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": 14
+    },
+    {
+      "state": "(2, 1, 0, 0, 1, 1, 1)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 0, 1, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 0, 0, 1, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 0, 0, 1, 1, 1)",
+      "action": "scan",
+      "next_state": "(2, 1, 0, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 0, 1, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6775,
+      "reward": 15
+    },
+    {
+      "state": "(2, 1, 0, 1, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 0, 1, 0, 0, 0)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 1, 0, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 0, 1, 0, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 0, 1, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6775,
+      "reward": 15
+    },
+    {
+      "state": "(2, 1, 0, 1, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 0, 1, 0, 0, 1)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 1, 0, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 0, 1, 0, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 0, 1, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.44999999999999996,
+      "reward": 15
+    },
+    {
+      "state": "(2, 1, 0, 1, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 0, 1, 0, 1, 0)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 1, 0, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 0, 1, 0, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 0, 1, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.44999999999999996,
+      "reward": 15
+    },
+    {
+      "state": "(2, 1, 0, 1, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 0, 1, 0, 1, 1)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 1, 0, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 0, 1, 0, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 0, 1, 0, 1, 1)",
+      "action": "scan",
+      "next_state": "(2, 1, 0, 1, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 0, 1, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6775,
+      "reward": 23
+    },
+    {
+      "state": "(2, 1, 0, 1, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": 14
+    },
+    {
+      "state": "(2, 1, 0, 1, 1, 0, 0)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 1, 1, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 0, 1, 1, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 0, 1, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6775,
+      "reward": 23
+    },
+    {
+      "state": "(2, 1, 0, 1, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.32249999999999995,
+      "reward": 14
+    },
+    {
+      "state": "(2, 1, 0, 1, 1, 0, 1)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 1, 1, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 0, 1, 1, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 0, 1, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.44999999999999996,
+      "reward": 23
+    },
+    {
+      "state": "(2, 1, 0, 1, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": 14
+    },
+    {
+      "state": "(2, 1, 0, 1, 1, 1, 0)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 1, 1, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 0, 1, 1, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 0, 1, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.44999999999999996,
+      "reward": 23
+    },
+    {
+      "state": "(2, 1, 0, 1, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.55,
+      "reward": 14
+    },
+    {
+      "state": "(2, 1, 0, 1, 1, 1, 1)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 1, 1, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 0, 1, 1, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 0, 1, 1, 1, 1)",
+      "action": "scan",
+      "next_state": "(2, 1, 0, 1, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 1, 0, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.8275,
+      "reward": 15
+    },
+    {
+      "state": "(2, 1, 1, 0, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 1, 0, 0, 0, 0)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 1, 0, 0, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 1, 0, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.8275,
+      "reward": 15
+    },
+    {
+      "state": "(2, 1, 1, 0, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 1, 0, 0, 0, 1)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 0, 0, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 1, 0, 0, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 1, 0, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6000000000000001,
+      "reward": 15
+    },
+    {
+      "state": "(2, 1, 1, 0, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 1, 0, 0, 1, 0)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 0, 0, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 1, 0, 0, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 1, 0, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6000000000000001,
+      "reward": 15
+    },
+    {
+      "state": "(2, 1, 1, 0, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 1, 0, 0, 1, 1)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 0, 0, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 1, 0, 0, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 1, 0, 0, 1, 1)",
+      "action": "scan",
+      "next_state": "(2, 1, 1, 0, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 1, 0, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.8275,
+      "reward": 23
+    },
+    {
+      "state": "(2, 1, 1, 0, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": 14
+    },
+    {
+      "state": "(2, 1, 1, 0, 1, 0, 0)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 1, 0, 1, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 1, 0, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.8275,
+      "reward": 23
+    },
+    {
+      "state": "(2, 1, 1, 0, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": 14
+    },
+    {
+      "state": "(2, 1, 1, 0, 1, 0, 1)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 0, 1, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 1, 0, 1, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 1, 0, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6000000000000001,
+      "reward": 23
+    },
+    {
+      "state": "(2, 1, 1, 0, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": 14
+    },
+    {
+      "state": "(2, 1, 1, 0, 1, 1, 0)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 0, 1, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 1, 0, 1, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 1, 0, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6000000000000001,
+      "reward": 23
+    },
+    {
+      "state": "(2, 1, 1, 0, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": 14
+    },
+    {
+      "state": "(2, 1, 1, 0, 1, 1, 1)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 0, 1, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 1, 0, 1, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 1, 0, 1, 1, 1)",
+      "action": "scan",
+      "next_state": "(2, 1, 1, 0, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 1, 1, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.8275,
+      "reward": 15
+    },
+    {
+      "state": "(2, 1, 1, 1, 0, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 1, 1, 0, 0, 0)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 1, 0, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 1, 1, 0, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 1, 1, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.8275,
+      "reward": 15
+    },
+    {
+      "state": "(2, 1, 1, 1, 0, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 1, 1, 0, 0, 1)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 1, 0, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 1, 1, 0, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 1, 1, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6000000000000001,
+      "reward": 15
+    },
+    {
+      "state": "(2, 1, 1, 1, 0, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 1, 1, 0, 1, 0)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 1, 0, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 1, 1, 0, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 1, 1, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6000000000000001,
+      "reward": 15
+    },
+    {
+      "state": "(2, 1, 1, 1, 0, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 1, 1, 0, 1, 1)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 1, 0, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 1, 1, 0, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 1, 1, 0, 1, 1)",
+      "action": "scan",
+      "next_state": "(2, 1, 1, 1, 0, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    },
+    {
+      "state": "(2, 1, 1, 1, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.8275,
+      "reward": 23
+    },
+    {
+      "state": "(2, 1, 1, 1, 1, 0, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": 14
+    },
+    {
+      "state": "(2, 1, 1, 1, 1, 0, 0)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 1, 1, 0, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 1, 1, 1, 0, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 1, 1, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.8275,
+      "reward": 23
+    },
+    {
+      "state": "(2, 1, 1, 1, 1, 0, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.1725,
+      "reward": 14
+    },
+    {
+      "state": "(2, 1, 1, 1, 1, 0, 1)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 1, 1, 0, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 1, 1, 1, 0, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 1, 1, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6000000000000001,
+      "reward": 23
+    },
+    {
+      "state": "(2, 1, 1, 1, 1, 1, 0)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": 14
+    },
+    {
+      "state": "(2, 1, 1, 1, 1, 1, 0)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 1, 1, 1, 0)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 1, 1, 1, 1, 0)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 1, 1, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.6000000000000001,
+      "reward": 23
+    },
+    {
+      "state": "(2, 1, 1, 1, 1, 1, 1)",
+      "action": "advance",
+      "next_state": "('end',)",
+      "probability": 0.39999999999999997,
+      "reward": 14
+    },
+    {
+      "state": "(2, 1, 1, 1, 1, 1, 1)",
+      "action": "rest",
+      "next_state": "(2, 1, 1, 1, 1, 1, 1)",
+      "probability": 1,
+      "reward": -1
+    },
+    {
+      "state": "(2, 1, 1, 1, 1, 1, 1)",
+      "action": "retreat",
+      "next_state": "('end',)",
+      "probability": 1,
+      "reward": 6
+    },
+    {
+      "state": "(2, 1, 1, 1, 1, 1, 1)",
+      "action": "scan",
+      "next_state": "(2, 1, 1, 1, 1, 0, 0)",
+      "probability": 1,
+      "reward": -2
+    }
+  ]
+}
